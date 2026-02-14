@@ -1,0 +1,11 @@
+# Ignore Python cache files
+__pycache__
+
+# Ignore virtual environment
+.venv
+
+# Ignore vscode settings
+.vscode
+
+# Ignore environment variables file
+.env

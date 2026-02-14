@@ -1,0 +1,4 @@
+nodejs
+holoviews >= 1.14
+bokeh==2.1.1
+atoma

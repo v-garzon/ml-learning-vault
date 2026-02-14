@@ -1,0 +1,833 @@
+## 📁 ML-LEARNING-VAULT - ESTRUCTURA COMPLETA
+
+```
+ml-learning-vault/
+├── README.md
+├── CATALOG.md
+├── search.sh
+├── .gitignore
+│
+├── deep_learning/
+│   ├── pytorch_fundamentals/           # PYTORCH-tutorial
+│   └── neural_networks_from_scratch/   # NN from scratch (only math)
+│
+├── reinforcement_learning/
+│   ├── basics/
+│   │   ├── dqn_pytorch/               # Deep_Q_Learning_w_PyTorch
+│   │   ├── dqn_tensorflow/            # Deep_Q_Learning_w_TF2
+│   │   ├── ddpg/                      # DDPG_Tutorial
+│   │   ├── ppo/                       # PPO-Tutorial
+│   │   └── td3/                       # TD3-Tutorial
+│   ├── advanced/
+│   │   ├── rainbow_dqn/               # rainbow-is-all-you-need
+│   │   ├── rl_adventure/              # RL-Adventure
+│   │   └── rllib_rainbow/             # DQN-RAINBOW (RAY-RLLIB)
+│   └── environments/
+│       ├── snake_ai/                  # Snake_AI
+│       ├── connect_four/              # Connect_Four_AI
+│       ├── dino_ai/                   # DinoAI
+│       ├── doom/                      # DOOM
+│       ├── street_fighter/            # StreetFighter
+│       └── super_mario/               # Super_Mario
+│
+├── llm_agents/
+│   ├── crewai/
+│   │   ├── maya_akim_course/          # CrewAI-MayaAkim
+│   │   ├── codewithbrandon_course/    # CrewAI-codewithbrandon
+│   │   └── master_course/             # master-crewai-course
+│   ├── autogen/
+│   │   └── maya_akim_course/          # AutoGen-MayaAkim
+│   └── ai_data_assistant/             # AIDataAssistant
+│
+├── neural_odes/
+│   ├── neural_ode_basics/             # neural-ode
+│   └── torchdyn_tutorials/            # torchdyn-tutorials
+│
+├── hyperparameter_optimization/
+│   ├── optuna/                        # Optuna_tutorial
+│   └── general/                       # Hyperparameter_Optimization
+│
+├── libraries_tutorials/
+│   ├── skrl/                          # skrl_tutorial
+│   ├── rllib/                         # rllib_tutorial
+│   └── polars/                        # Polars_tutorial
+│
+└── programming_fundamentals/
+    ├── algorithmic_trading/           # algorithmic-trading
+    ├── docker/                        # Docker
+    ├── git/                           # git
+    ├── numpy_logical/                 # Numpy Logical
+    └── python_basics/                 # PYTHON
+```
+
+---
+
+## 📄 README.md
+
+```markdown
+# ML Learning Vault
+
+Personal library of machine learning, deep learning, and reinforcement learning tutorials, implementations, and experiments collected over 3+ years.
+
+## 📊 Stats
+
+- **60+ projects** across multiple ML domains
+- **Deep Learning**: PyTorch, Neural Networks from scratch
+- **Reinforcement Learning**: DQN, PPO, TD3, Rainbow, game environments
+- **LLM Agents**: CrewAI, AutoGen, multi-agent systems
+- **Neural ODEs**: torchdyn, differential equations for ML
+- **Hyperparameter Optimization**: Optuna, custom algorithms
+
+## 🗂️ Repository Structure
+
+```
+ml-learning-vault/
+├── deep_learning/              # Neural networks, PyTorch fundamentals
+├── reinforcement_learning/     # RL algorithms and game environments
+│   ├── basics/                # DQN, DDPG, PPO, TD3
+│   ├── advanced/              # Rainbow DQN, advanced techniques
+│   └── environments/          # Game AIs (Snake, DOOM, Mario, etc.)
+├── llm_agents/                # CrewAI, AutoGen, agent frameworks
+├── neural_odes/               # Neural Ordinary Differential Equations
+├── hyperparameter_optimization/ # Optuna, optimization techniques
+├── libraries_tutorials/       # skrl, RLlib, Polars
+└── programming_fundamentals/  # Docker, Git, Python basics
+```
+
+## 🔍 Quick Search
+
+Use the search script to find projects:
+
+```bash
+# General search
+./search.sh "DQN"
+
+# Search by tags
+./search.sh -t "RL,PyTorch"
+./search.sh -t "Games"
+
+# Search by category
+./search.sh -c "RL"
+./search.sh -c "LLM"
+
+# Search by type
+./search.sh -type "Tutorial"
+./search.sh -type "Project"
+
+# Search by status
+./search.sh -s "Complete"
+```
+
+## 📖 Full Catalog
+
+See [CATALOG.md](CATALOG.md) for a complete table of all 60+ projects with:
+- Project descriptions
+- Technology tags
+- Status tracking
+- Source attribution
+
+## 🎯 Featured Topics
+
+### Reinforcement Learning
+- **Algorithms**: DQN (PyTorch & TensorFlow), DDPG, PPO, TD3, Rainbow DQN
+- **Frameworks**: skrl, RLlib, custom implementations
+- **Environments**: Snake AI, Connect Four, Chrome Dino, DOOM, Street Fighter, Super Mario
+
+### LLM & Agents
+- **CrewAI**: Multiple courses (Maya Akim, CodeWithBrandon, master course)
+- **AutoGen**: Multi-agent systems
+- **Custom**: AI Data Assistant
+
+### Neural ODEs
+- Basic implementations
+- torchdyn framework tutorials
+- Continuous depth models
+
+### Hyperparameter Optimization
+- Optuna (Bayesian optimization)
+- Custom algorithms
+- Grid search & random search alternatives
+
+## 📝 Usage
+
+Each project contains:
+- `requirements.txt` - Python dependencies (with Python version commented)
+- Source code organized in logical structure
+- Documentation where applicable
+
+To use a project:
+```bash
+cd reinforcement_learning/basics/dqn_pytorch
+pip install -r requirements.txt
+python main.py  # or follow project-specific instructions
+```
+
+## 🏷️ Tags Legend
+
+- **RL**: Reinforcement Learning
+- **DL**: Deep Learning
+- **LLM**: Large Language Models
+- **PyTorch**: PyTorch framework
+- **TensorFlow**: TensorFlow framework
+- **Games**: Game AI environments
+- **Agents**: Multi-agent systems
+- **HyperOpt**: Hyperparameter optimization
+- **NODE**: Neural ODEs
+
+## 📊 Organization Philosophy
+
+This vault serves as both:
+1. **Learning archive**: Tracking ML journey from basics to advanced topics
+2. **Reference library**: Quick access to implementations and techniques
+3. **Code templates**: Reusable patterns for future projects
+
+Projects are organized by domain rather than chronology, making it easy to find related work across different learning sources.
+
+---
+
+**Last Updated**: February 2026  
+**Total Projects**: 60+  
+**Active Domains**: 7
+```
+
+---
+
+## 📊 CATALOG.md
+
+```markdown
+# ML Learning Vault - Complete Catalog
+
+Comprehensive index of all 60+ projects in this repository.
+
+## Table of Contents
+- [Deep Learning](#deep-learning)
+- [Reinforcement Learning](#reinforcement-learning)
+- [LLM & Agents](#llm--agents)
+- [Neural ODEs](#neural-odes)
+- [Hyperparameter Optimization](#hyperparameter-optimization)
+- [Libraries & Tutorials](#libraries--tutorials)
+- [Programming Fundamentals](#programming-fundamentals)
+
+---
+
+## Deep Learning
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| PyTorch Fundamentals | Tutorial | PyTorch, DL | Complete | `deep_learning/pytorch_fundamentals/` | Official PyTorch tutorials |
+| Neural Networks from Scratch | Project | NumPy, Math, DL | Complete | `deep_learning/neural_networks_from_scratch/` | Pure math implementation |
+
+---
+
+## Reinforcement Learning
+
+### Basics
+
+| Project | Type | Tags | Status | Path | Source |
+|---------|------|------|--------|------|--------|
+| DQN PyTorch | Tutorial | RL, DQN, PyTorch | Complete | `reinforcement_learning/basics/dqn_pytorch/` | Phil Tabor |
+| DQN TensorFlow | Tutorial | RL, DQN, TensorFlow | Complete | `reinforcement_learning/basics/dqn_tensorflow/` | Phil Tabor |
+| DDPG Tutorial | Tutorial | RL, DDPG, Actor-Critic | Complete | `reinforcement_learning/basics/ddpg/` | Phil Tabor (paper implementation) |
+| PPO Tutorial | Tutorial | RL, PPO | Complete | `reinforcement_learning/basics/ppo/` | - |
+| TD3 Tutorial | Tutorial | RL, TD3 | Complete | `reinforcement_learning/basics/td3/` | - |
+
+### Advanced
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| Rainbow DQN | Implementation | RL, DQN, Rainbow | Complete | `reinforcement_learning/advanced/rainbow_dqn/` | Based on paper |
+| RL Adventure | Tutorial | RL, Advanced | Complete | `reinforcement_learning/advanced/rl_adventure/` | - |
+| RLlib Rainbow DQN | Implementation | RL, DQN, RLlib | Complete | `reinforcement_learning/advanced/rllib_rainbow/` | Ray RLlib implementation |
+
+### Game Environments
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| Snake AI | Project | RL, DQN, Games | Complete | `reinforcement_learning/environments/snake_ai/` | Custom environment |
+| Connect Four AI | Project | RL, MCTS, Games | Complete | `reinforcement_learning/environments/connect_four/` | Monte Carlo Tree Search |
+| Chrome Dino AI | Project | RL, DQN, Games | Complete | `reinforcement_learning/environments/dino_ai/` | Chrome Dino game |
+| DOOM AI | Project | RL, PPO, Games | Complete | `reinforcement_learning/environments/doom/` | VizDoom environment |
+| Street Fighter AI | Project | RL, PPO, Games | Complete | `reinforcement_learning/environments/street_fighter/` | Gym Retro |
+| Super Mario AI | Project | RL, PPO, Games | Complete | `reinforcement_learning/environments/super_mario/` | Gym Super Mario Bros |
+
+---
+
+## LLM & Agents
+
+### CrewAI
+
+| Project | Type | Tags | Status | Path | Source |
+|---------|------|------|--------|------|--------|
+| CrewAI Maya Akim | Tutorial | LLM, CrewAI, Agents | Complete | `llm_agents/crewai/maya_akim_course/` | Maya Akim YouTube |
+| CrewAI CodeWithBrandon | Tutorial | LLM, CrewAI, Agents | Complete | `llm_agents/crewai/codewithbrandon_course/` | CodeWithBrandon YouTube |
+| CrewAI Master Course | Tutorial | LLM, CrewAI, Agents | Complete | `llm_agents/crewai/master_course/` | Comprehensive course |
+
+### AutoGen
+
+| Project | Type | Tags | Status | Path | Source |
+|---------|------|------|--------|------|--------|
+| AutoGen Maya Akim | Tutorial | LLM, AutoGen, Multi-Agent | Complete | `llm_agents/autogen/maya_akim_course/` | Maya Akim YouTube |
+
+### Other
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| AI Data Assistant | Tutorial | LLM, LangChain, Agents | Complete | `llm_agents/ai_data_assistant/` | Personal assistant framework |
+
+---
+
+## Neural ODEs
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| Neural ODE Basics | Tutorial | NODE, DiffEq | Complete | `neural_odes/neural_ode_basics/` | Basic implementations |
+| torchdyn Tutorials | Tutorial | NODE, torchdyn, PyTorch | Complete | `neural_odes/torchdyn_tutorials/` | Official torchdyn examples |
+
+---
+
+## Hyperparameter Optimization
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| Optuna Tutorial | Tutorial | HyperOpt, Optuna, Bayesian | Complete | `hyperparameter_optimization/optuna/` | Official docs |
+| General HyperOpt | Mixed | HyperOpt, Various | Complete | `hyperparameter_optimization/general/` | Multiple methods |
+
+---
+
+## Libraries & Tutorials
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| skrl Tutorial | Tutorial | RL, skrl | Complete | `libraries_tutorials/skrl/` | Official skrl docs |
+| RLlib Tutorial | Tutorial | RL, RLlib, Ray | Complete | `libraries_tutorials/rllib/` | Ray RLlib docs |
+| Polars Tutorial | Tutorial | DataFrames, Polars | Complete | `libraries_tutorials/polars/` | Modern DataFrame library |
+
+---
+
+## Programming Fundamentals
+
+| Project | Type | Tags | Status | Path | Notes |
+|---------|------|------|--------|------|-------|
+| Algorithmic Trading | Tutorial | Trading, Python | Complete | `programming_fundamentals/algorithmic_trading/` | - |
+| Docker | Tutorial | Docker, DevOps | Complete | `programming_fundamentals/docker/` | - |
+| Git | Tutorial | Git, VersionControl | Complete | `programming_fundamentals/git/` | - |
+| NumPy Logical | Tutorial | NumPy, Python | Complete | `programming_fundamentals/numpy_logical/` | - |
+| Python Basics | Tutorial | Python | Complete | `programming_fundamentals/python_basics/` | - |
+
+---
+
+## Legend
+
+**Type:**
+- **Tutorial**: Following a course/guide
+- **Implementation**: Paper/algorithm implementation  
+- **Project**: Original or heavily modified work
+- **Mixed**: Combination of multiple sources
+
+**Status:**
+- **Complete**: Finished and functional
+- **WIP**: Work in progress
+- **Archived**: Old/deprecated
+
+**Tags:**
+- **RL**: Reinforcement Learning
+- **DL**: Deep Learning
+- **LLM**: Large Language Models
+- **PyTorch**: PyTorch framework
+- **TensorFlow**: TensorFlow framework
+- **Games**: Game AI environments
+- **Agents**: Multi-agent systems
+- **HyperOpt**: Hyperparameter optimization
+- **NODE**: Neural Ordinary Differential Equations
+- **MCTS**: Monte Carlo Tree Search
+
+---
+
+**Total Projects**: 38 cataloged  
+**Categories**: 7  
+**Last Updated**: February 2026
+```
+
+---
+
+## 🔍 search.sh
+
+```bash
+#!/bin/bash
+
+# Colors for output
+GREEN='\033[0;32m'
+BLUE='\033[0;34m'
+YELLOW='\033[1;33m'
+RED='\033[0;31m'
+NC='\033[0m' # No Color
+
+show_help() {
+    echo -e "${BLUE}═══════════════════════════════════════════════════${NC}"
+    echo -e "${BLUE}  ML Learning Vault - Advanced Search Tool${NC}"
+    echo -e "${BLUE}═══════════════════════════════════════════════════${NC}"
+    echo ""
+    echo "Usage: ./search.sh [OPTIONS] QUERY"
+    echo ""
+    echo -e "${YELLOW}Search Options:${NC}"
+    echo "  -t TAGS       Search by tags (comma-separated)"
+    echo "  -c CATEGORY   Search by category/domain"
+    echo "  -s STATUS     Search by status (Complete, WIP, Archived)"
+    echo "  -type TYPE    Search by type (Tutorial, Project, Implementation)"
+    echo "  -h, --help    Show this help message"
+    echo ""
+    echo -e "${YELLOW}Examples:${NC}"
+    echo "  ./search.sh DQN"
+    echo "  ./search.sh -t 'RL,PyTorch'"
+    echo "  ./search.sh -t 'Games'"
+    echo "  ./search.sh -c 'Reinforcement Learning'"
+    echo "  ./search.sh -type Tutorial"
+    echo "  ./search.sh -s Complete"
+    echo ""
+    echo -e "${YELLOW}Available Categories:${NC}"
+    echo "  - Deep Learning"
+    echo "  - Reinforcement Learning"
+    echo "  - LLM & Agents"
+    echo "  - Neural ODEs"
+    echo "  - Hyperparameter Optimization"
+    echo "  - Libraries & Tutorials"
+    echo "  - Programming Fundamentals"
+    echo ""
+    echo -e "${YELLOW}Common Tags:${NC}"
+    echo "  RL, DL, LLM, PyTorch, TensorFlow, Games, Agents,"
+    echo "  HyperOpt, NODE, MCTS, DQN, PPO, TD3, CrewAI"
+}
+
+# Check if CATALOG.md exists
+if [ ! -f "CATALOG.md" ]; then
+    echo -e "${RED}Error: CATALOG.md not found in current directory${NC}"
+    echo "Make sure you're in the ml-learning-vault root directory"
+    exit 1
+fi
+
+# Show help
+if [ "$1" == "-h" ] || [ "$1" == "--help" ] || [ -z "$1" ]; then
+    show_help
+    exit 0
+fi
+
+# Function to format and display results
+display_results() {
+    local results="$1"
+    local count=$(echo "$results" | grep -v "^$" | wc -l)
+    
+    if [ $count -eq 0 ]; then
+        echo -e "${YELLOW}No results found${NC}"
+        return
+    fi
+    
+    echo -e "${GREEN}Found $count result(s):${NC}"
+    echo ""
+    echo "$results"
+}
+
+# Parse arguments and search
+case "$1" in
+    -t)
+        echo -e "${BLUE}Searching by tags: ${YELLOW}$2${NC}"
+        echo ""
+        results=$(grep -i "$2" CATALOG.md | grep "^|" | grep -v "Project.*Type.*Tags" | grep -v "^$")
+        display_results "$results"
+        ;;
+    -c)
+        echo -e "${BLUE}Searching in category: ${YELLOW}$2${NC}"
+        echo ""
+        # Search in section headers and their content
+        results=$(awk -v cat="$2" 'BEGIN{IGNORECASE=1; found=0} 
+            /^## / {found=0} 
+            $0 ~ cat {found=1} 
+            found && /^\|/ && !/Project.*Type.*Tags/ {print}' CATALOG.md)
+        display_results "$results"
+        ;;
+    -s)
+        echo -e "${BLUE}Searching by status: ${YELLOW}$2${NC}"
+        echo ""
+        results=$(awk -F'|' -v status="$2" 'BEGIN{IGNORECASE=1} 
+            $5 ~ status && /^\|/ && !/Project.*Type.*Tags/ {print}' CATALOG.md)
+        display_results "$results"
+        ;;
+    -type)
+        echo -e "${BLUE}Searching by type: ${YELLOW}$2${NC}"
+        echo ""
+        results=$(awk -F'|' -v type="$2" 'BEGIN{IGNORECASE=1} 
+            $3 ~ type && /^\|/ && !/Project.*Type.*Tags/ {print}' CATALOG.md)
+        display_results "$results"
+        ;;
+    *)
+        echo -e "${BLUE}General search for: ${YELLOW}$1${NC}"
+        echo ""
+        results=$(grep -i "$1" CATALOG.md | grep "^|" | grep -v "Project.*Type.*Tags" | grep -v "^$")
+        display_results "$results"
+        ;;
+esac
+
+echo ""
+echo -e "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+echo -e "${GREEN}Tip: Use './search.sh -h' for more search options${NC}"
+echo -e "${GREEN}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
+```
+
+**Make executable:**
+```bash
+chmod +x search.sh
+```
+
+---
+
+## 🚫 .gitignore
+
+```gitignore
+# ═══════════════════════════════════════════
+# ML Learning Vault - .gitignore
+# ═══════════════════════════════════════════
+
+# ─────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ─────────────────────────────────────────
+# Jupyter Notebook
+# ─────────────────────────────────────────
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ─────────────────────────────────────────
+# ML/DL Specific
+# ─────────────────────────────────────────
+# Models
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.weights
+
+# Datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.arrow
+
+# Training logs & artifacts
+logs/
+_Old_logs/
+wandb/
+runs/
+tensorboard/
+checkpoints/
+saved_models/
+mlruns/
+.mlflow/
+
+# ─────────────────────────────────────────
+# IDEs & Editors
+# ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ─────────────────────────────────────────
+# OS Files
+# ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ─────────────────────────────────────────
+# Environment Variables
+# ─────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ─────────────────────────────────────────
+# Temporary Files
+# ─────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.log
+*.bak
+*.swp
+*~
+
+# ─────────────────────────────────────────
+# Docker
+# ─────────────────────────────────────────
+docker-compose.override.yml
+.dockerignore
+
+# ─────────────────────────────────────────
+# Node.js (for web projects)
+# ─────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ─────────────────────────────────────────
+# Large Files (GitHub limits)
+# ─────────────────────────────────────────
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z
+*.bin
+*.dat
+
+# ─────────────────────────────────────────
+# Specific to this vault
+# ─────────────────────────────────────────
+# Keep structure but ignore heavy assets
+*/data/
+*/datasets/
+*/models/
+*/checkpoints/
+*/logs/
+*/wandb/
+*/_Old_logs/
+```
+
+---
+
+## 🗺️ MAPPING: CSV → ml-learning-vault Structure
+
+```bash
+# ═══════════════════════════════════════════════════════════
+# COMPLETE MAPPING FROM CSV PATHS TO ml-learning-vault
+# ═══════════════════════════════════════════════════════════
+
+# ─────────────────────────────────────────────────────────
+# DEEP LEARNING
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/Machine_Learning/PYTORCH-tutorial
+  → deep_learning/pytorch_fundamentals/
+
+/media/vgarzoon/HD2/Machine_Learning/Neural Network/NN from scratch (only math)
+  → deep_learning/neural_networks_from_scratch/
+
+# ─────────────────────────────────────────────────────────
+# REINFORCEMENT LEARNING - BASICS
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/Machine_Learning/Machine_Learning_w_Phill/Deep_Q_Learning_w_PyTorch
+  → reinforcement_learning/basics/dqn_pytorch/
+
+/media/vgarzoon/HD2/Machine_Learning/Machine_Learning_w_Phill/Deep_Q_Learning_w_TF2
+  → reinforcement_learning/basics/dqn_tensorflow/
+
+/media/vgarzoon/HD2/Machine_Learning/Machine_Learning_w_Phill/How_to_Implement_Deep_Learning_Papers_DDPG_Tutorial
+  → reinforcement_learning/basics/ddpg/
+
+/media/vgarzoon/HD2/PPO-Tutorial
+  → reinforcement_learning/basics/ppo/
+
+/media/vgarzoon/HD2/TD3-Tutorial
+  → reinforcement_learning/basics/td3/
+
+# ─────────────────────────────────────────────────────────
+# REINFORCEMENT LEARNING - ADVANCED
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/RL_Trading/Other/rainbow-is-all-you-need
+  → reinforcement_learning/advanced/rainbow_dqn/
+
+/media/vgarzoon/HD2/RL_Trading/Other/RL-Adventure
+  → reinforcement_learning/advanced/rl_adventure/
+
+/media/vgarzoon/HD2/RL_Trading/RAY-RLLIB/DQN-RAINBOW
+  → reinforcement_learning/advanced/rllib_rainbow/
+
+# ─────────────────────────────────────────────────────────
+# REINFORCEMENT LEARNING - GAME ENVIRONMENTS
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/Machine_Learning/RL/Snake_AI
+  → reinforcement_learning/environments/snake_ai/
+
+/media/vgarzoon/HD2/Machine_Learning/RL/Connect_Four_AI
+  → reinforcement_learning/environments/connect_four/
+
+/media/vgarzoon/HD2/Machine_Learning/RL_for_games/DinoAI
+  → reinforcement_learning/environments/dino_ai/
+
+/media/vgarzoon/HD2/Machine_Learning/RL_for_games/DOOM
+  → reinforcement_learning/environments/doom/
+
+/media/vgarzoon/HD2/Machine_Learning/RL_for_games/StreetFighter
+  → reinforcement_learning/environments/street_fighter/
+
+/media/vgarzoon/HD2/Machine_Learning/RL_for_games/Super_Mario
+  → reinforcement_learning/environments/super_mario/
+
+# ─────────────────────────────────────────────────────────
+# LLM AGENTS - CrewAI
+# ─────────────────────────────────────────────────────────
+/home/vgarzoon/Documents/AIPersonalAssistant/Tutorials/CrewAI-MayaAkim
+  → llm_agents/crewai/maya_akim_course/
+
+/home/vgarzoon/Documents/AIPersonalAssistant/Tutorials/CrewAI-codewithbrandon
+  → llm_agents/crewai/codewithbrandon_course/
+
+/home/vgarzoon/Desktop/master-crewai-course
+  → llm_agents/crewai/master_course/
+
+# ─────────────────────────────────────────────────────────
+# LLM AGENTS - AutoGen
+# ─────────────────────────────────────────────────────────
+/home/vgarzoon/Documents/AIPersonalAssistant/Tutorials/AutoGen-MayaAkim
+  → llm_agents/autogen/maya_akim_course/
+
+# ─────────────────────────────────────────────────────────
+# LLM AGENTS - Other
+# ─────────────────────────────────────────────────────────
+/home/vgarzoon/Documents/AIPersonalAssistant/Tutorials/AIDataAssistant
+  → llm_agents/ai_data_assistant/
+
+# ─────────────────────────────────────────────────────────
+# NEURAL ODEs
+# ─────────────────────────────────────────────────────────
+/home/vgarzoon/Desktop/NeuralODEs/neural-ode
+  → neural_odes/neural_ode_basics/
+
+/home/vgarzoon/Desktop/NeuralODEs/torchdyn-tutorials
+  → neural_odes/torchdyn_tutorials/
+
+# ─────────────────────────────────────────────────────────
+# HYPERPARAMETER OPTIMIZATION
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/Optuna_tutorial
+  → hyperparameter_optimization/optuna/
+
+/media/vgarzoon/HD2/Hyperparameter_Optimization
+  → hyperparameter_optimization/general/
+
+# ─────────────────────────────────────────────────────────
+# LIBRARIES & TUTORIALS
+# ─────────────────────────────────────────────────────────
+/media/vgarzoon/HD2/Machine_Learning/skrl_tutorial
+  → libraries_tutorials/skrl/
+
+/media/vgarzoon/HD2/Machine_Learning/rllib_tutorial
+  → libraries_tutorials/rllib/
+
+/media/vgarzoon/HD2/Machine_Learning/Polars_tutorial
+  → libraries_tutorials/polars/
+
+# ─────────────────────────────────────────────────────────
+# PROGRAMMING FUNDAMENTALS
+# ─────────────────────────────────────────────────────────
+/home/vgarzoon/Documents/VSCODE/algorithmic-trading
+  → programming_fundamentals/algorithmic_trading/
+
+/home/vgarzoon/Documents/VSCODE/Docker
+  → programming_fundamentals/docker/
+
+/home/vgarzoon/Documents/VSCODE/git
+  → programming_fundamentals/git/
+
+/home/vgarzoon/Documents/VSCODE/Numpy Logical
+  → programming_fundamentals/numpy_logical/
+
+/home/vgarzoon/Documents/VSCODE/PYTHON
+  → programming_fundamentals/python_basics/
+
+# ═══════════════════════════════════════════════════════════
+# PROJECTS NOT INCLUDED IN ml-learning-vault
+# (These go to other repos)
+# ═══════════════════════════════════════════════════════════
+
+# → forex-forecasting-research (private repo):
+/home/vgarzoon/Desktop/AMITY
+/home/vgarzoon/Desktop/Forex Forecasting
+/home/vgarzoon/Desktop/NeuralODEs/HFTSimulator
+/home/vgarzoon/Desktop/NeuralODEs/myHFTSimulator
+/home/vgarzoon/Documents/RL_Trading/SKRL_2/LAST_AI_PROJECT
+/media/vgarzoon/HD2/FAIA
+/media/vgarzoon/HD2/FAIA_2
+/media/vgarzoon/HD2/FinancialTradingAsAGameHuang_Chieng-Yi
+/media/vgarzoon/HD2/NN/NN
+/media/vgarzoon/HD2/NN/NN_2
+/media/vgarzoon/HD2/NN/NN_3
+/media/vgarzoon/HD2/NN/NN_4
+/media/vgarzoon/HD2/NN/NN_5
+/media/vgarzoon/HD2/NN/TEST_NN
+/media/vgarzoon/HD2/RL_Trading/SKRL
+/media/vgarzoon/HD2/RL_Trading/SKRL_2_real_folders/DQN_RAINBOW
+/media/vgarzoon/HD2/RL_Trading/SKRL_2_real_folders/HCY2
+/media/vgarzoon/HD2/RL_Trading/SKRL_2_real_folders/HCY3
+/media/vgarzoon/HD2/Scalping1
+/media/vgarzoon/HD2/TRADING
+
+# → hotzone-hyperparameter-optimization (public repo):
+/media/vgarzoon/HD2/RL_Trading/HOTZONE_OPTIM
+
+# → web-development-portfolio (public repo):
+/media/vgarzoon/HD2/WEB
+
+# → Other (misc/personal):
+/home/vgarzoon/Desktop/phisics          # UPC physics coursework
+/home/vgarzoon/Desktop/Lotery           # Personal project
+```

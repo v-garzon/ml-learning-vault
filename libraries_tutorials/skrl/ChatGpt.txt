@@ -1,0 +1,79 @@
+categorical models vs deterministic models vs tabular models vs gaussian models in 
+reinforcement learning
+________________________________________________________________________________________
+
+In reinforcement learning, there are different types of models that can be used to 
+represent the relationship between the agent's actions and the environment's state. 
+These models can broadly be categorized into categorical models, deterministic models, 
+tabular models, and Gaussian models.
+
+    Categorical Models: Categorical models are used when the state and/or action 
+    space of the environment is discrete. These models can represent the probability 
+    distribution over the different actions that can be taken in a given state. 
+    Categorical models are often used in policy gradient methods where the policy is 
+    represented as a categorical distribution over actions.
+
+    Deterministic Models: Deterministic models are used when the environment's dynamics 
+    are deterministic, i.e., given a state and action, the next state is uniquely 
+    determined. Deterministic models can be represented using a function that maps a 
+    state-action pair to the next state. These models are commonly used in model-based 
+    reinforcement learning algorithms.
+
+    Tabular Models: Tabular models are used when the state and/or action space is small 
+    and discrete. These models store the value of each state-action pair in a table. 
+    Tabular models are often used in value-based reinforcement learning methods like 
+    Q-learning and SARSA.
+
+    Gaussian Models: Gaussian models are used when the environment's dynamics are 
+    stochastic and the state and/or action space is continuous. These models represent 
+    the probability distribution over the next state given the current state and 
+    action as a Gaussian distribution. Gaussian models are often used in model-based 
+    reinforcement learning algorithms like model predictive control.
+
+In summary, the choice of model in reinforcement learning depends on the properties of 
+the environment and the specific requirements of the learning algorithm. Categorical 
+models are used for discrete state and/or action spaces, deterministic models are used 
+for deterministic environments, tabular models are used for small discrete state and/or 
+action spaces, and Gaussian models are used for continuous state and/or action spaces 
+with stochastic dynamics.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+shared models vs separate models in ppo
+________________________________________________________________________________________
+
+In reinforcement learning, Proximal Policy Optimization (PPO) is a popular algorithm 
+that can be used to learn policies for agents. The choice between using shared models 
+versus separate models in PPO depends on the specific task and the nature of the data.
+
+    Shared Models in PPO: In PPO, shared models can be used to learn policies for 
+    multiple tasks using the same set of parameters. By sharing parameters, the model 
+    can learn to extract relevant features that are useful for multiple tasks, which can 
+    improve generalization performance. For example, in a robotics task where multiple 
+    robots have to perform similar tasks, a shared model can be used to learn policies 
+    for each robot.
+
+    Separate Models in PPO: In PPO, separate models can be used to learn policies for 
+    each task using distinct sets of parameters. This approach can be useful when the 
+    tasks have distinct objectives or require different feature representations. For 
+    example, in a robotic assembly task where each robot has a unique task, separate 
+    models can be used to learn policies for each robot.
+
+Here are some considerations when choosing between shared models and separate models in 
+PPO:
+
+    Shared Models: Shared models can be useful when the tasks share some underlying 
+    structure or feature representations. By sharing parameters, the model can learn 
+    to extract relevant features that are useful for multiple tasks, which can improve 
+    generalization performance. However, using a shared model can make it more 
+    challenging to optimize the policy for each individual task.
+
+    Separate Models: Separate models can be useful when the tasks have distinct 
+    objectives or require different feature representations. By using separate models, 
+    each policy can be optimized for the specific task at hand. However, using separate 
+    models can increase the complexity of the overall system and require more training 
+    time.
+
+In general, the choice between shared models and separate models in PPO depends on the 
+specific task and the trade-offs between model complexity, training time, and 
+performance.

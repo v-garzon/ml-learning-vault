@@ -1,0 +1,185 @@
+Failure # 1 (occurred at 2023-05-15_13-56-03)
+Traceback (most recent call last):
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/tune/execution/ray_trial_executor.py", line 1231, in get_next_executor_event
+    future_result = ray.get(ready_future)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/_private/client_mode_hook.py", line 105, in wrapper
+    return func(*args, **kwargs)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/_private/worker.py", line 2523, in get
+    raise value
+ray.exceptions.RayActorError: The actor died because of an error raised in its creation task, [36mray::PPO.__init__()[39m (pid=63860, ip=192.168.1.14, repr=PPO)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/evaluation/worker_set.py", line 242, in _setup
+    self.add_workers(
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/evaluation/worker_set.py", line 635, in add_workers
+    raise result.get()
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/actor_manager.py", line 488, in __fetch_result
+    result = ray.get(r)
+ray.exceptions.RayActorError: The actor died because of an error raised in its creation task, [36mray::RolloutWorker.__init__()[39m (pid=64108, ip=192.168.1.14, repr=<ray.rllib.evaluation.rollout_worker.RolloutWorker object at 0x7f46e32213c0>)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 138, in check_gym_environments
+    raise ValueError(ERR_MSG_OLD_GYM_API.format(env, ""))
+ValueError: Your environment (<RLlibEnv instance>) does not abide to the new gymnasium-style API!
+From Ray 2.3 on, RLlib only supports the new (gym>=0.26 or gymnasium) Env APIs.
+
+Learn more about the most important changes here:
+https://github.com/openai/gym and here: https://github.com/Farama-Foundation/Gymnasium
+
+In order to fix this problem, do the following:
+
+1) Run `pip install gymnasium` on your command line.
+2) Change all your import statements in your code from
+   `import gym` -> `import gymnasium as gym` OR
+   `from gym.space import Discrete` -> `from gymnasium.spaces import Discrete`
+
+For your custom (single agent) gym.Env classes:
+3.1) Either wrap your old Env class via the provided `from gymnasium.wrappers import
+     EnvCompatibility` wrapper class.
+3.2) Alternatively to 3.1:
+ - Change your `reset()` method to have the call signature 'def reset(self, *,
+   seed=None, options=None)'
+ - Return an additional info dict (empty dict should be fine) from your `reset()`
+   method.
+ - Return an additional `truncated` flag from your `step()` method (between `done` and
+   `info`). This flag should indicate, whether the episode was terminated prematurely
+   due to some time constraint or other kind of horizon setting.
+
+For your custom RLlib `MultiAgentEnv` classes:
+4.1) Either wrap your old MultiAgentEnv via the provided
+     `from ray.rllib.env.wrappers.multi_agent_env_compatibility import
+     MultiAgentEnvCompatibility` wrapper class.
+4.2) Alternatively to 4.1:
+ - Change your `reset()` method to have the call signature
+   'def reset(self, *, seed=None, options=None)'
+ - Return an additional per-agent info dict (empty dict should be fine) from your
+   `reset()` method.
+ - Rename `dones` into `terminateds` and only set this to True, if the episode is really
+   done (as opposed to has been terminated prematurely due to some horizon/time-limit
+   setting).
+ - Return an additional `truncateds` per-agent dictionary flag from your `step()`
+   method, including the `__all__` key (100% analogous to your `dones/terminateds`
+   per-agent dict).
+   Return this new `truncateds` dict between `dones/terminateds` and `infos`. This
+   flag should indicate, whether the episode (for some agent or all agents) was
+   terminated prematurely due to some time constraint or other kind of horizon setting.
+
+
+During handling of the above exception, another exception occurred:
+
+[36mray::RolloutWorker.__init__()[39m (pid=64108, ip=192.168.1.14, repr=<ray.rllib.evaluation.rollout_worker.RolloutWorker object at 0x7f46e32213c0>)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/evaluation/rollout_worker.py", line 616, in __init__
+    check_env(self.env)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 92, in check_env
+    raise ValueError(
+ValueError: Traceback (most recent call last):
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 81, in check_env
+    check_gym_environments(env)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 138, in check_gym_environments
+    raise ValueError(ERR_MSG_OLD_GYM_API.format(env, ""))
+ValueError: Your environment (<RLlibEnv instance>) does not abide to the new gymnasium-style API!
+From Ray 2.3 on, RLlib only supports the new (gym>=0.26 or gymnasium) Env APIs.
+
+Learn more about the most important changes here:
+https://github.com/openai/gym and here: https://github.com/Farama-Foundation/Gymnasium
+
+In order to fix this problem, do the following:
+
+1) Run `pip install gymnasium` on your command line.
+2) Change all your import statements in your code from
+   `import gym` -> `import gymnasium as gym` OR
+   `from gym.space import Discrete` -> `from gymnasium.spaces import Discrete`
+
+For your custom (single agent) gym.Env classes:
+3.1) Either wrap your old Env class via the provided `from gymnasium.wrappers import
+     EnvCompatibility` wrapper class.
+3.2) Alternatively to 3.1:
+ - Change your `reset()` method to have the call signature 'def reset(self, *,
+   seed=None, options=None)'
+ - Return an additional info dict (empty dict should be fine) from your `reset()`
+   method.
+ - Return an additional `truncated` flag from your `step()` method (between `done` and
+   `info`). This flag should indicate, whether the episode was terminated prematurely
+   due to some time constraint or other kind of horizon setting.
+
+For your custom RLlib `MultiAgentEnv` classes:
+4.1) Either wrap your old MultiAgentEnv via the provided
+     `from ray.rllib.env.wrappers.multi_agent_env_compatibility import
+     MultiAgentEnvCompatibility` wrapper class.
+4.2) Alternatively to 4.1:
+ - Change your `reset()` method to have the call signature
+   'def reset(self, *, seed=None, options=None)'
+ - Return an additional per-agent info dict (empty dict should be fine) from your
+   `reset()` method.
+ - Rename `dones` into `terminateds` and only set this to True, if the episode is really
+   done (as opposed to has been terminated prematurely due to some horizon/time-limit
+   setting).
+ - Return an additional `truncateds` per-agent dictionary flag from your `step()`
+   method, including the `__all__` key (100% analogous to your `dones/terminateds`
+   per-agent dict).
+   Return this new `truncateds` dict between `dones/terminateds` and `infos`. This
+   flag should indicate, whether the episode (for some agent or all agents) was
+   terminated prematurely due to some time constraint or other kind of horizon setting.
+
+
+The above error has been found in your environment! We've added a module for checking your custom environments. It may cause your experiment to fail if your environment is not set up correctly. You can disable this behavior via calling `config.environment(disable_env_checking=True)`. You can run the environment checking module standalone by calling ray.rllib.utils.check_env([your env]).
+
+During handling of the above exception, another exception occurred:
+
+[36mray::PPO.__init__()[39m (pid=63860, ip=192.168.1.14, repr=PPO)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/algorithms/algorithm.py", line 466, in __init__
+    super().__init__(
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/tune/trainable/trainable.py", line 169, in __init__
+    self.setup(copy.deepcopy(self.config))
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/algorithms/algorithm.py", line 592, in setup
+    self.workers = WorkerSet(
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/evaluation/worker_set.py", line 194, in __init__
+    raise e.args[0].args[2]
+ValueError: Traceback (most recent call last):
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 81, in check_env
+    check_gym_environments(env)
+  File "/home/vgarzoon/Desktop/rllib/.venv/lib/python3.10/site-packages/ray/rllib/utils/pre_checks/env.py", line 138, in check_gym_environments
+    raise ValueError(ERR_MSG_OLD_GYM_API.format(env, ""))
+ValueError: Your environment (<RLlibEnv instance>) does not abide to the new gymnasium-style API!
+From Ray 2.3 on, RLlib only supports the new (gym>=0.26 or gymnasium) Env APIs.
+
+Learn more about the most important changes here:
+https://github.com/openai/gym and here: https://github.com/Farama-Foundation/Gymnasium
+
+In order to fix this problem, do the following:
+
+1) Run `pip install gymnasium` on your command line.
+2) Change all your import statements in your code from
+   `import gym` -> `import gymnasium as gym` OR
+   `from gym.space import Discrete` -> `from gymnasium.spaces import Discrete`
+
+For your custom (single agent) gym.Env classes:
+3.1) Either wrap your old Env class via the provided `from gymnasium.wrappers import
+     EnvCompatibility` wrapper class.
+3.2) Alternatively to 3.1:
+ - Change your `reset()` method to have the call signature 'def reset(self, *,
+   seed=None, options=None)'
+ - Return an additional info dict (empty dict should be fine) from your `reset()`
+   method.
+ - Return an additional `truncated` flag from your `step()` method (between `done` and
+   `info`). This flag should indicate, whether the episode was terminated prematurely
+   due to some time constraint or other kind of horizon setting.
+
+For your custom RLlib `MultiAgentEnv` classes:
+4.1) Either wrap your old MultiAgentEnv via the provided
+     `from ray.rllib.env.wrappers.multi_agent_env_compatibility import
+     MultiAgentEnvCompatibility` wrapper class.
+4.2) Alternatively to 4.1:
+ - Change your `reset()` method to have the call signature
+   'def reset(self, *, seed=None, options=None)'
+ - Return an additional per-agent info dict (empty dict should be fine) from your
+   `reset()` method.
+ - Rename `dones` into `terminateds` and only set this to True, if the episode is really
+   done (as opposed to has been terminated prematurely due to some horizon/time-limit
+   setting).
+ - Return an additional `truncateds` per-agent dictionary flag from your `step()`
+   method, including the `__all__` key (100% analogous to your `dones/terminateds`
+   per-agent dict).
+   Return this new `truncateds` dict between `dones/terminateds` and `infos`. This
+   flag should indicate, whether the episode (for some agent or all agents) was
+   terminated prematurely due to some time constraint or other kind of horizon setting.
+
+
+The above error has been found in your environment! We've added a module for checking your custom environments. It may cause your experiment to fail if your environment is not set up correctly. You can disable this behavior via calling `config.environment(disable_env_checking=True)`. You can run the environment checking module standalone by calling ray.rllib.utils.check_env([your env]).
+

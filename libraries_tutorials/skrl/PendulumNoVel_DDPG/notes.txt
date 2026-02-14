@@ -1,0 +1,4 @@
+The examples use a wrapper around the original environment to 
+mask the velocity in the observation. The intention is to make 
+the MDP partially observable and to show the capabilities of 
+recurrent neural networks

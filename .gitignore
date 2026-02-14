@@ -1,0 +1,170 @@
+# ═══════════════════════════════════════════
+# ML Learning Vault - .gitignore
+# ═══════════════════════════════════════════
+
+# ─────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ─────────────────────────────────────────
+# Jupyter Notebook
+# ─────────────────────────────────────────
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_checkpoints
+
+# ─────────────────────────────────────────
+# ML/DL Specific
+# ─────────────────────────────────────────
+# Models
+*.h5
+*.hdf5
+*.pb
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.model
+*.weights
+
+# Datasets
+data/
+datasets/
+*.csv
+*.tsv
+*.json
+*.jsonl
+*.parquet
+*.feather
+*.arrow
+
+# Training logs & artifacts
+logs/
+_Old_logs/
+wandb/
+runs/
+tensorboard/
+checkpoints/
+saved_models/
+mlruns/
+.mlflow/
+
+# ─────────────────────────────────────────
+# IDEs & Editors
+# ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ─────────────────────────────────────────
+# OS Files
+# ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ─────────────────────────────────────────
+# Environment Variables
+# ─────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ─────────────────────────────────────────
+# Temporary Files
+# ─────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.log
+*.bak
+*~
+
+# ─────────────────────────────────────────
+# Docker
+# ─────────────────────────────────────────
+docker-compose.override.yml
+.dockerignore
+
+# ─────────────────────────────────────────
+# Node.js (for web projects)
+# ─────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ─────────────────────────────────────────
+# Large Files (GitHub limits)
+# ─────────────────────────────────────────
+*.gz
+*.zip
+*.tar
+*.rar
+*.7z
+*.bin
+*.dat
+
+# ─────────────────────────────────────────
+# Specific to this vault
+# ─────────────────────────────────────────
+# Keep structure but ignore heavy assets
+*/data/
+*/datasets/
+*/models/
+*/checkpoints/
+*/logs/
+*/wandb/
+*/_Old_logs/
+data-mod*
+.git
